@@ -84,7 +84,7 @@ export default function GlobalSearch() {
     () =>
       debounce(async (query: string) => {
 
-        if (isAlogliaConfigured){
+        if (!isAlogliaConfigured){
           setSearchError(true);
           setSuggestions([]);
           setShowSuggestions(false);
